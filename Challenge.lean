@@ -46,7 +46,7 @@ set_option maxHeartbeats 4000000
 
 /-! ## Part 1: Lemma A & Lemma D Over `𝔽₁₁³` (All 8 Non-Split Affine Quadric Normal Forms) -/
 
-@[expose] public abbrev Pt := Nat × Nat × Nat
+public abbrev Pt := Nat × Nat × Nat
 
 @[expose] public def p11 : Nat := 11
 @[expose] public def ns11 : Nat := 2
@@ -149,7 +149,6 @@ set_option maxHeartbeats 4000000
   nonVertex.length == 120 &&
   (nonVertex.map encPt).Nodup
 
-    Every zero-sum-of-length-11-free sequence hits at most `11² - 1 = 120` distinct points. -/
 @[expose] public def countRulingLinesAt (kind : Fin 8) (pt : Pt) : Nat :=
   let (x0, y0, z0) := pt
   projDirs11.foldl (fun acc (dx, dy, dz) =>
@@ -163,7 +162,6 @@ set_option maxHeartbeats 4000000
   (quadPts kind).all fun pt =>
     if sing == some pt then true else countRulingLinesAt kind pt ≤ 2
 
-    Every smooth point lies on `≤ 2` affine ruling lines, giving the `Φ₁(0)`-block threshold `30`. -/
 @[expose] public def verifyReserveAndAbsorb
     (N M1 M2 Pquad numC : Nat) (cases : List (Nat × Nat)) : Bool :=
   let planeMax := 40
