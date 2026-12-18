@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 proof of rank-3 Davenport constant upper bound C_53 <= 13/4"
+  description: >-
+    Lean 4.36.0 + Mathlib formalization certifying all finite-field F_11^3 quadric ruling-line bounds, Bezout intersection bounds, reserve-and-absorb combinatorics, and telescoping divisor inequalities for the rank-3 Davenport constant upper bound C_53 <= 13/4 = 3.25.
+  authors:
+    - "Nakul Tiruviluamala"
+  license: "MIT"
+  responsible_maintainers:
+    - "Nakul Tiruviluamala"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B75", "11P70"]
+
+sources:
+  - title: "Lean 4 proof of rank-3 Davenport constant upper bound C_53 <= 13/4 Certificate"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_53a_v2"
+    type: "other"
+    location: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_53a_v2"
+    relationship: "formalizes"
+    author_endorsement: "authored"
+    note: "Exact rational/combinatorial certificate formalized in this repository."
+  - title: "Optimization Problems: Constant 53a"
+    contributors:
+      - name: "Terence Tao"
+        role: "maintainer"
+      - name: "Damek Davis"
+        role: "maintainer"
+      - name: "Paata Ivanisvili"
+        role: "maintainer"
+    id: "https://teorth.github.io/optimizationproblems/constants/53a.html"
+    type: "other"
+    location: "https://github.com/teorth/optimizationproblems/blob/main/constants/53a.md"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Problem definition and public ledger of bounds for constant 53a."
+
+status:
+  scope: >-
+    Proves PalomarBase.C_53a_v2.c53a_v2_master_certificate in Solution.lean without importing Challenge.lean, using only
+    [propext, Classical.choice, Quot.sound] and zero sorry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "PalomarBase.C_53a_v2.c53a_v2_master_certificate"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+review:
+  status: "unreviewed"
+  notes: "Not independently peer-reviewed."
+
+automation:
+  methods:
+    - method: "agent"
+      prompting_notes: "Prepared with AI assistance under Nakul Tiruviluamala's direction, review, and verification."
