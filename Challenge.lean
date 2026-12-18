@@ -336,8 +336,6 @@ set_option maxHeartbeats 4000000
 
 @[expose] public def dpMain : List Nat := computeDpTable 1 2 8 19 35 45 62
 
-    with equality uniquely at `n = 77` (`E(77) = 19`), and `E(143) = 35`, `E(1001) = 244`. -/
-
 public theorem c53a_v2_master_certificate :
     (∀ k : Fin 8, checkSmoothRulingLines k = true) ∧
     verifyReserveAndAbsorb 127 10 10 0 4 [(5, 16), (4, 15), (3, 12), (2, 12)] = true ∧
